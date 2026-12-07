@@ -94,6 +94,8 @@ def main():
                    help="Puntos de maestría mínimos con el campeón (por defecto 100000)")
     p.add_argument("--dias", type=int, default=120, help="Solo partidas de los últimos N días (por defecto 120)")
     p.add_argument("--salida", default="datos_top")
+    p.add_argument("--jugadores", default="",
+                   help='Jugadores concretos a incluir primero, "Nombre#TAG@region" separados por coma')
     a = p.parse_args()
 
     regiones = [r.strip().lower() for r in a.regiones.split(",") if r.strip()]
@@ -138,6 +140,30 @@ def main():
         candidatos.sort(key=lambda c: c["maestria"], reverse=True)
         guardar_json(f_jug, candidatos)
         print(f"{len(candidatos)} jugadores con {a.min_maestria:,}+ puntos de maestría.")
+    # Jugadores pedidos a mano: van primero, aunque no estén en Challenger/GM
+    import urllib.parse
+    extra = []
+    for txt in [x.strip() for x in a.jugadores.split(",") if x.strip()]:
+        if "#" not in txt or "@" not in txt:
+            sys.exit(f'Formato de --jugadores: "Nombre#TAG@region" (recibí: {txt})')
+        rid, reg = txt.rsplit("@", 1)
+        reg = reg.lower()
+        if reg not in PLATAFORMAS:
+            sys.exit(f"Región desconocida en --jugadores: {reg}")
+        nombre, tag = rid.rsplit("#", 1)
+        cta = riot.get(f"https://{REGIONES[reg][0]}.api.riotgames.com/riot/account/v1/accounts/by-riot-id/"
+                       f"{urllib.parse.quote(nombre)}/{urllib.parse.quote(tag)}", permitir_404=True)
+        if not cta:
+            print(f"No encontré a {rid} en {reg.upper()}; lo salto.")
+            continue
+        m = riot.get(f"https://{PLATAFORMAS[reg]}.api.riotgames.com/lol/champion-mastery/v4/champion-masteries/"
+                     f"by-puuid/{cta['puuid']}/by-champion/{champ_id}", permitir_404=True)
+        extra.append({"puuid": cta["puuid"], "liga": f"elegido ({rid})", "lp": 0, "region": reg,
+                      "maestria": (m or {}).get("championPoints", 0)})
+        print(f"Incluyo a {rid} ({extra[-1]['maestria']:,} pts de maestría).")
+    vistos = {e["puuid"] for e in extra}
+    candidatos = extra + [c for c in candidatos if c["puuid"] not in vistos]
+
     if not candidatos:
         sys.exit("Ningún jugador supera la maestría mínima. Prueba con --min-maestria más bajo.")
 
