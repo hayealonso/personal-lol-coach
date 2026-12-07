@@ -182,6 +182,7 @@ def main():
     print(f"Ya tienes {len(tengo)} partidas. Buscando hasta {a.partidas}...")
     lock = threading.Lock()
     en_curso = set()
+    conocidos = {c["puuid"] for c in candidatos}
 
     def buscar(grupo):
         for c in grupo:
@@ -208,6 +209,14 @@ def main():
                     with lock:
                         revisadas.add(mid)
                     continue
+                # quien juega el campeón en una partida de alto elo también es buen candidato
+                for x in m["info"]["participants"]:
+                    if x.get("championId") == champ_id and x.get("puuid"):
+                        with lock:
+                            if x["puuid"] not in conocidos:
+                                conocidos.add(x["puuid"])
+                                grupo.append({"puuid": x["puuid"], "liga": "descubierto en partida",
+                                              "lp": 0, "region": c["region"], "maestria": 0})
                 guardar_json(d_p / f"{mid}.json", m)
                 guardar_json(d_t / f"{mid}.json", tl)
                 with lock:
