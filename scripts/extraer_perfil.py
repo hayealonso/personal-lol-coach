@@ -11,6 +11,7 @@ datos_lol/perfil_features.json, con lo necesario para analizar tu juego:
 
 No usa internet. Uso:
     python extraer_perfil.py
+    python extraer_perfil.py --datos datos_top/Gwen --campeon Gwen   (jugadores top)
 """
 import argparse
 import json
@@ -18,12 +19,16 @@ import sys
 from pathlib import Path
 
 
-def resumen_partida(m, tl, puuid):
+def resumen_partida(m, tl, puuid=None, campeon=None):
     info = m["info"]
     parts = info["participants"]
-    yo = next((x for x in parts if x.get("puuid") == puuid), None)
+    if campeon:
+        yo = next((x for x in parts if x.get("championName", "").lower() == campeon.lower()), None)
+    else:
+        yo = next((x for x in parts if x.get("puuid") == puuid), None)
     if not yo:
         return None
+    puuid = yo["puuid"]
     rival = next((x for x in parts if yo.get("teamPosition") and x.get("teamPosition") == yo["teamPosition"]
                   and x["teamId"] != yo["teamId"]), None)
     campos = ["championName", "teamPosition", "win", "kills", "deaths", "assists", "totalMinionsKilled",
@@ -128,18 +133,22 @@ def resumen_partida(m, tl, puuid):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--datos", default="datos_lol")
+    p.add_argument("--campeon", default=None,
+                   help="Para partidas de otros (ej. datos_top/Gwen): analiza a quien jugó este campeón")
     a = p.parse_args()
     d = Path(a.datos)
-    if not (d / "cuenta.json").exists():
-        sys.exit(f"No encuentro {d / 'cuenta.json'}. Corre antes descargar_perfil.py.")
-    puuid = json.loads((d / "cuenta.json").read_text(encoding="utf-8"))["puuid"]
+    puuid = None
+    if not a.campeon:
+        if not (d / "cuenta.json").exists():
+            sys.exit(f"No encuentro {d / 'cuenta.json'}. Corre antes descargar_perfil.py.")
+        puuid = json.loads((d / "cuenta.json").read_text(encoding="utf-8"))["puuid"]
     salida = []
     archivos = sorted((d / "partidas").glob("*.json"))
     for i, f in enumerate(archivos, 1):
         m = json.loads(f.read_text(encoding="utf-8"))
         ft = d / "timelines" / f.name
         tl = json.loads(ft.read_text(encoding="utf-8")) if ft.exists() else None
-        r = resumen_partida(m, tl, puuid)
+        r = resumen_partida(m, tl, puuid, a.campeon)
         if r:
             salida.append(r)
         if i % 100 == 0:
