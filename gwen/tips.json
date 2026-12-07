@@ -1,0 +1,293 @@
+{
+ "version": "0.1",
+ "parche": "26.23",
+ "fecha": "2026-12-07",
+ "campeona": "Gwen",
+ "rol": "top",
+ "tips": [
+  {
+   "id": "t01",
+   "fase": "identidad",
+   "consejo": "Gwen escala con oro (AP), no con niveles: prioriza recursos.",
+   "por_que": "Buffs de ratios AP; jungla > top por oro.",
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "1:15:26"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "1:15"
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "fase": "linea",
+   "consejo": "Prioriza CS y oro de torre; aprende a sobrevivir el matchup antes que a pelear.",
+   "por_que": "Gwen sin oro no hace nada.",
+   "fuentes": [
+    {
+     "id": "rank1-abr26",
+     "t": "1:12"
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "fase": "linea",
+   "consejo": "Juega reactivo: pelea cuando el rival gaste su habilidad clave.",
+   "por_que": "Tu ventaja está en trades tras su error.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "15:36"
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "fase": "linea",
+   "consejo": "Freeze cerca de tu torre.",
+   "por_que": "Superas en rango a melee con Q y puedes perseguir con R.",
+   "fuentes": [
+    {
+     "id": "rank1-abr26",
+     "t": "12:38"
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "fase": "linea",
+   "consejo": "No pelees en el crash de la 3ª oleada lejos de tu torre.",
+   "por_que": "Ahí entra la jungla rival y 'todos pierden la partida'.",
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "26:20"
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "fase": "linea",
+   "consejo": "Recall en cuanto muere el último melee; cede los rangeds.",
+   "por_que": "Melee = doble XP y casi doble oro.",
+   "fuentes": [
+    {
+     "id": "mauro-sol",
+     "t": "1:13"
+    },
+    {
+     "id": "mauro-sol",
+     "t": "8:40"
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "fase": "linea",
+   "consejo": "Recall antes del scuttle si el oro no cambia tu compra.",
+   "por_que": "Llegas fuerte a la pelea del scuttle.",
+   "fuentes": [
+    {
+     "id": "mauro-sol",
+     "t": "7:44"
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "fase": "linea",
+   "consejo": "Kill a nivel 6 si se sobreextienden en tu level-up timer; sincroniza Ignite+R.",
+   "por_que": "Tu primer pico de all-in.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "15:15"
+    },
+    {
+     "id": "rank1-abr26",
+     "t": "10:20"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "fase": "mecanica",
+   "consejo": "Trades E-W-Q; all-ins E-W-R; teamfight inicia con E-W-R.",
+   "por_que": "Borde de W: pegas sin que te peguen; la R ralentiza 60%.",
+   "fuentes": [
+    {
+     "id": "ult-2025",
+     "t": "12:19"
+    },
+    {
+     "id": "ult-2025",
+     "t": "12:50"
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "fase": "mecanica",
+   "consejo": "Sin W, retírate (o comprométete hasta el final con Conqueror).",
+   "por_que": "Sin W eres frágil.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "20:20"
+    },
+    {
+     "id": "ult-2025",
+     "t": "10:48"
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "fase": "mecanica",
+   "consejo": "Q al máximo hasta nivel 9, luego E.",
+   "por_que": "Puntos tempranos en E aportan poco.",
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "15:38"
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "fase": "build",
+   "consejo": "Dusk and Dawn → Shadowflame → Rabadon's → Void Staff → Zhonya's/Banshee's.",
+   "por_que": "Ítem de recursos y luego AP puro.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "7:40"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "55:50"
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "fase": "build",
+   "consejo": "Riftmaker 2º solo si vas atrás o te one-shotean; nunca 1º.",
+   "por_que": "Riftmaker no ayuda a recolectar recursos.",
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:48"
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "fase": "build",
+   "consejo": "Quédate en botas tier 1; prioriza varas. Lucidity si no llevas Inspiración.",
+   "por_que": "Más AP antes; Lucidity baja CD de TP/Flash.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "11:18"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:24:27"
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "fase": "runas",
+   "consejo": "Conqueror por defecto; Storm Raider's vs 3+ rangos 'de verdad'.",
+   "por_que": "Storm Raider's es inútil vs bruisers y rangos que pelean en tu W.",
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "2:15"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "12:13"
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "fase": "hechizos",
+   "consejo": "Flash+TP en top (parche 26.23).",
+   "por_que": "Buff grande de CD de TP; contrarresta Ignite/Exhaust rival.",
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "0:48"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:19:16"
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "fase": "midgame",
+   "consejo": "Splitpush hasta 2–3 ítems, en el lado opuesto al objetivo.",
+   "por_que": "Atraes presión y acumulas oro.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "17:40"
+    },
+    {
+     "id": "rank1-abr26",
+     "t": "13:26"
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "fase": "midgame",
+   "consejo": "Si solo rebotas oleadas, slow push; one-shotea solo cuando puedas progresar (torre, placas, invadir).",
+   "por_que": "Evitar el 'ping-pong'.",
+   "fuentes": [
+    {
+     "id": "mauro-sol",
+     "t": "13:44"
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "fase": "late",
+   "consejo": "Decide split vs 5v5 según comp y oro; si las peleas no funcionan, comprométete al split.",
+   "por_que": "Gwen front-to-back necesita tanque+enchanter.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "18:26"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "19:19"
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "fase": "late",
+   "consejo": "En teamfight, flanquea a squishies; vs comp tanque, front-to-back.",
+   "por_que": "Juegas como asesina.",
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "19:51"
+    }
+   ]
+  }
+ ]
+}
