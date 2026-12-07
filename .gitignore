@@ -1,0 +1,4 @@
+datos_lol/
+__pycache__/
+*.tmp
+.env

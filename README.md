@@ -1,0 +1,29 @@
+# Personal LoL Coach
+
+Proyecto personal, privado y **no comercial** de análisis de mis propias partidas de League of Legends.
+
+## Qué hace
+
+1. Descarga mi historial de partidas clasificatorias y sus timelines desde la **API oficial de Riot Games**.
+2. Descarga partidas de jugadores Challenger y Grandmaster con los mismos campeones y rol.
+3. Compara mis estadísticas por minuto (oro, CS, XP, posicionamiento, objetivos) con esos benchmarks.
+4. Entrena un modelo de machine learning que sugiere qué mejorar en cada etapa de la partida. El análisis se hace **después de jugar**, nunca en tiempo real.
+
+## Alcance
+
+- Uso exclusivamente personal. No se publica, no se vende y no tiene otros usuarios.
+- Solo usa la API oficial de Riot: `account-v1`, `match-v5` (partidas y timelines) y `league-v4`.
+- No usa scraping de sitios de terceros, ni el cliente del juego, ni información oculta.
+- Las claves de la API nunca se guardan en este repositorio.
+
+## Uso
+
+```bash
+python scripts/descargar_perfil.py --riot-id "Nombre#TAG" --region las
+```
+
+El script pide la clave de Riot por teclado (o la lee de la variable `RIOT_API_KEY`). Solo usa la librería estándar de Python.
+
+---
+
+Personal LoL Coach isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
