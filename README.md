@@ -22,6 +22,17 @@ Proyecto personal, privado y **no comercial** de análisis de mis propias partid
 python scripts/descargar_perfil.py --riot-id "Nombre#TAG" --region las
 ```
 
+### Curvas de poder por minuto
+
+Idea del video "The math behind champion scaling" (MachineLoLing): comparar igual con igual, minuto a minuto, en vez de mirar el winrate según la duración.
+
+```bash
+python scripts/estados_partida.py --datos datos_lol          # tabla de estados por minuto (estados.csv)
+python scripts/curvas_poder.py --fuente "Tú=datos_lol" --fuente "Challenger/GM=datos_top/Gwen" --fuente "Sol1XD=datos_sol"
+```
+
+`curvas_poder.py` genera `curvas/curvas_poder.md` con la diferencia de oro con el rival de línea, el ritmo de oro del equipo, el winrate a la par por minuto y las ventanas de poder por rival. No llama a la API de Riot.
+
 El script pide la clave de Riot por teclado (o la lee de la variable `RIOT_API_KEY`). Solo usa la librería estándar de Python.
 
 ---
