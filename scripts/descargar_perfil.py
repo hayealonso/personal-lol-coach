@@ -102,10 +102,16 @@ class Riot:
                     sys.exit(f"Riot respondió 400 (petición inválida): {url.split('?')[0]}. "
                              "Suele ser una clave mal pegada o un Riot ID mal escrito.")
                 if e.code in (401, 403):
+                    try:
+                        detalle = e.read().decode("utf-8", "replace")[:300]
+                    except Exception:
+                        detalle = ""
                     sys.exit(
-                        "La clave fue rechazada (401/403). Las claves de desarrollo "
-                        "caducan cada 24 h: genera una nueva en developer.riotgames.com "
-                        "y vuelve a lanzar el script."
+                        f"Riot rechazó la petición: HTTP {e.code}.\n"
+                        f"  Endpoint: {url.split('?')[0]}\n"
+                        f"  Respuesta de Riot: {detalle}\n"
+                        f"  Clave usada: {self.clave[:10]}... ({len(self.clave)} caracteres)\n"
+                        "Revisa que esa sea la clave nueva (las de desarrollo caducan cada 24 h)."
                     )
                 if e.code == 404:
                     sys.exit(f"No encontrado (404): {url.split('?')[0]}")
@@ -140,6 +146,8 @@ def main():
         sys.exit('El Riot ID debe llevar el tag, por ejemplo "Nombre#LAS".')
     nombre, tag = a.riot_id.rsplit("#", 1)
 
+    if os.environ.get("RIOT_API_KEY"):
+        print("Usando la clave de la variable RIOT_API_KEY.")
     clave = os.environ.get("RIOT_API_KEY") or getpass.getpass("Pega tu clave de la API de Riot (no se verá): ")
     # quita espacios y caracteres invisibles (p. ej. Ctrl+V en PowerShell mete \x16)
     clave = "".join(c for c in clave if c.isprintable() and not c.isspace())
