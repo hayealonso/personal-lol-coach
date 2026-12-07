@@ -1,1066 +1,1384 @@
 {
- "version": "0.2",
- "parche": "26.23",
- "nota": "Gwen MID. sitios.* = lectura manual de lolalytics; stats.* lo rellena el análisis con la API oficial.",
- "matchups": [
-  {
-   "campeon": "LeBlanc",
-   "carril": "mid",
-   "nivel": "muy_dificil",
-   "como_jugar": [
-    "Farmear bajo torre, no perseguir.",
-    "Vs asesinos: Bone Plating + Unflinching."
-   ],
-   "fuentes": [
+  "version": "0.2",
+  "parche": "26.23",
+  "nota": "Gwen MID. sitios.* = lectura manual de lolalytics; stats.* lo rellena el análisis con la API oficial.",
+  "matchups": [
     {
-     "id": "mauro-sol",
-     "t": "4:19"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 44.95,
-     "delta2": -10.63,
-     "partidas": 327,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "GENERAL"
-  },
-  {
-   "campeon": "Talon",
-   "carril": "mid",
-   "nivel": "dificil",
-   "como_jugar": [
-    "Si roamea: crashea, placa, acelera tu ítem."
-   ],
-   "fuentes": [
-    {
-     "id": "pochi-sol-mid",
-     "t": "6:33"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 49.67,
-     "delta2": -5.1,
-     "partidas": 151,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "GENERAL"
-  },
-  {
-   "campeon": "Xerath",
-   "carril": "mid",
-   "nivel": "dificil",
-   "como_jugar": [
-    "Vs rango puro: Storm Raider's o E en nivel 1 para entrar."
-   ],
-   "fuentes": [
-    {
-     "id": "solii-oct26",
-     "t": "4:05"
+      "campeon": "LeBlanc",
+      "carril": "mid",
+      "nivel": "muy_dificil",
+      "como_jugar": [
+        "Farmear bajo torre, no perseguir.",
+        "Vs asesinos: Bone Plating + Unflinching."
+      ],
+      "fuentes": [
+        {
+          "id": "mauro-sol",
+          "t": "4:19"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 44.95,
+          "delta2": -10.63,
+          "partidas": 327,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 69.2,
+        "partidas": 13,
+        "mejores_items": {
+          "primer_item_comun": "Maldición del Liche",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (80% en 5)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -128,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 42.4,
+        "gold_diff_10": -366,
+        "cs_diff_10": -9
+      },
+      "calidad_consejo": "GENERAL"
     },
     {
-     "id": "pochi-sol-mid",
-     "t": "1:28"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 50.39,
-     "delta2": -3.83,
-     "partidas": 256,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "GENERAL"
-  },
-  {
-   "campeon": "Lissandra",
-   "carril": "mid",
-   "nivel": "dificil",
-   "como_jugar": [
-    "Tiene CC para atraparte al entrar: no comprometerse sin W."
-   ],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 50.65,
-     "delta2": -3.9,
-     "partidas": 383,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "GENERAL"
-  },
-  {
-   "campeon": "Akali",
-   "carril": "mid",
-   "nivel": "dificil",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 51.46,
-     "delta2": -4.92,
-     "partidas": 616,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Irelia",
-   "carril": "mid",
-   "nivel": "dificil",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 51.76,
-     "delta2": -4.71,
-     "partidas": 199,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Yone",
-   "carril": "mid",
-   "nivel": "dificil",
-   "como_jugar": [
-    "Storm Raider's; spacing, poke y desenganche; va escudo antes que robo de vida."
-   ],
-   "fuentes": [
+      "campeon": "Talon",
+      "carril": "mid",
+      "nivel": "dificil",
+      "como_jugar": [
+        "Si roamea: crashea, placa, acelera tu ítem."
+      ],
+      "fuentes": [
+        {
+          "id": "pochi-sol-mid",
+          "t": "6:33"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 49.67,
+          "delta2": -5.1,
+          "partidas": 151,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 25.0,
+        "partidas": 8,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (17% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -918,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 7.1,
+        "gold_diff_10": -265,
+        "cs_diff_10": 11
+      },
+      "calidad_consejo": "GENERAL"
+    },
     {
-     "id": "edu-nov26",
-     "t": "1:24:08"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 51.76,
-     "delta2": -3.55,
-     "partidas": 655,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Ahri",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 52.26,
-     "delta2": -1.83,
-     "partidas": 1016,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Fizz",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 52.38,
-     "delta2": -1.39,
-     "partidas": 399,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Vel'Koz",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 52.67,
-     "delta2": -1.1,
-     "partidas": 150,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Zoe",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 52.85,
-     "delta2": -2.27,
-     "partidas": 263,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Annie",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 53.05,
-     "delta2": -0.1,
-     "partidas": 262,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Katarina",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 53.22,
-     "delta2": -0.9,
-     "partidas": 481,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Ekko",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 53.24,
-     "delta2": 0.0,
-     "partidas": 618,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Vladimir",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 53.26,
-     "delta2": -0.74,
-     "partidas": 383,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Galio",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [
-    "Banshee's contra su enganche."
-   ],
-   "fuentes": [
+      "campeon": "Xerath",
+      "carril": "mid",
+      "nivel": "dificil",
+      "como_jugar": [
+        "Vs rango puro: Storm Raider's o E en nivel 1 para entrar."
+      ],
+      "fuentes": [
+        {
+          "id": "solii-oct26",
+          "t": "4:05"
+        },
+        {
+          "id": "pochi-sol-mid",
+          "t": "1:28"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 50.39,
+          "delta2": -3.83,
+          "partidas": 256,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 55.6,
+        "partidas": 9,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (50% en 8)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -166,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 26.7,
+        "gold_diff_10": -292,
+        "cs_diff_10": 0
+      },
+      "calidad_consejo": "GENERAL"
+    },
     {
-     "id": "1v9-sep26",
-     "t": "9:50"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 53.5,
-     "delta2": -1.48,
-     "partidas": 443,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Viktor",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [
-    "Mago: rompe su freeze entrando con W."
-   ],
-   "fuentes": [
+      "campeon": "Lissandra",
+      "carril": "mid",
+      "nivel": "dificil",
+      "como_jugar": [
+        "Tiene CC para atraparte al entrar: no comprometerse sin W."
+      ],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 50.65,
+          "delta2": -3.9,
+          "partidas": 383,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 62.5,
+        "partidas": 16,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (75% en 8)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -256,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 38.6,
+        "gold_diff_10": -504,
+        "cs_diff_10": -8
+      },
+      "calidad_consejo": "GENERAL"
+    },
     {
-     "id": "sol-mid-2024",
-     "t": "14:11"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 54.27,
-     "delta2": -1.71,
-     "partidas": 586,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "GENERAL"
-  },
-  {
-   "campeon": "Aurelion Sol",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 54.45,
-     "delta2": 0.11,
-     "partidas": 191,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Yasuo",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [
-    "Respeta su 3ª Q; oleada cerca de tu torre."
-   ],
-   "fuentes": [
+      "campeon": "Akali",
+      "carril": "mid",
+      "nivel": "dificil",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 51.46,
+          "delta2": -4.92,
+          "partidas": 616,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 52.2,
+        "partidas": 23,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (78% en 9)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -382,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 33.0,
+        "gold_diff_10": -252,
+        "cs_diff_10": -7
+      }
+    },
     {
-     "id": "edu-nov26",
-     "t": "22:54"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 54.67,
-     "delta2": -1.04,
-     "partidas": 653,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Aurora",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 55.24,
-     "delta2": 0.67,
-     "partidas": 248,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Azir",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 55.61,
-     "delta2": -1.86,
-     "partidas": 205,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Syndra",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 55.66,
-     "delta2": -1.2,
-     "partidas": 645,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Diana",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 56.42,
-     "delta2": 1.97,
-     "partidas": 296,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Orianna",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 56.75,
-     "delta2": -1.02,
-     "partidas": 363,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Locke",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 57.23,
-     "delta2": 1.04,
-     "partidas": 491,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Hwei",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 57.32,
-     "delta2": 2.69,
-     "partidas": 314,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Kassadin",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [
-    "Ambos escalan: presiona antes de su nivel 16."
-   ],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 57.39,
-     "delta2": 2.04,
-     "partidas": 284,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "SUPUESTO"
-  },
-  {
-   "campeon": "Cassiopeia",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 57.41,
-     "delta2": -0.32,
-     "partidas": 108,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Ryze",
-   "carril": "mid",
-   "nivel": "parejo",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 57.49,
-     "delta2": -1.18,
-     "partidas": 167,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Malzahar",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 57.51,
-     "delta2": 2.53,
-     "partidas": 466,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Taliyah",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 58.2,
-     "delta2": 2.09,
-     "partidas": 256,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Zed",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [
-    "Bone Plating + Unflinching; su patrón de trade es W-Q."
-   ],
-   "fuentes": [
+      "campeon": "Irelia",
+      "carril": "mid",
+      "nivel": "dificil",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 51.76,
+          "delta2": -4.71,
+          "partidas": 199,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 50.0,
+        "partidas": 8,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Maldad",
+          "mejor_primer_item": "Ocaso y Alba (60% en 5)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -1086,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 21.5,
+        "gold_diff_10": -896,
+        "cs_diff_10": -27
+      }
+    },
     {
-     "id": "mauro-sol",
-     "t": "4:19"
-    }
-   ],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 58.23,
-     "delta2": 2.26,
-     "partidas": 565,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Vex",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 58.26,
-     "delta2": 5.02,
-     "partidas": 218,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Akshan",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 59.2,
-     "delta2": 4.04,
-     "partidas": 201,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Twisted Fate",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 59.66,
-     "delta2": 4.81,
-     "partidas": 466,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Sylas",
-   "carril": "mid",
-   "nivel": "favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 59.8,
-     "delta2": 2.92,
-     "partidas": 602,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Qiyana",
-   "carril": "mid",
-   "nivel": "muy_favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 60.26,
-     "delta2": 3.77,
-     "partidas": 151,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Mel",
-   "carril": "mid",
-   "nivel": "muy_favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 60.53,
-     "delta2": 4.62,
-     "partidas": 152,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Lux",
-   "carril": "mid",
-   "nivel": "muy_favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 60.98,
-     "delta2": 6.57,
-     "partidas": 346,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Veigar",
-   "carril": "mid",
-   "nivel": "muy_favorable",
-   "como_jugar": [
-    "Su jaula no te frena si entras con E-W."
-   ],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 62.06,
-     "delta2": 7.45,
-     "partidas": 398,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   },
-   "calidad_consejo": "SUPUESTO"
-  },
-  {
-   "campeon": "Anivia",
-   "carril": "mid",
-   "nivel": "muy_favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 65.15,
-     "delta2": 10.02,
-     "partidas": 198,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Ezreal",
-   "carril": "mid",
-   "nivel": "muy_favorable",
-   "como_jugar": [],
-   "fuentes": [],
-   "sitios": {
-    "lolalytics_emerald_plus": {
-     "wr_gwen": 65.57,
-     "delta2": 3.64,
-     "partidas": 366,
-     "parche": "26.23",
-     "leido": "2026-12-07"
-    }
-   },
-   "stats": {
-    "winrate_gwen": null,
-    "partidas": null,
-    "mejores_items": null,
-    "gold_diff_15": null,
-    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
-   }
-  },
-  {
-   "campeon": "Pantheon",
-   "carril": "mid",
-   "nivel": "sin_datos",
-   "como_jugar": [
-    "Aguanta tu R hasta que gaste su E (bloqueo), luego todo el burst."
-   ],
-   "fuentes": [
+      "campeon": "Yone",
+      "carril": "mid",
+      "nivel": "dificil",
+      "como_jugar": [
+        "Storm Raider's; spacing, poke y desenganche; va escudo antes que robo de vida."
+      ],
+      "fuentes": [
+        {
+          "id": "edu-nov26",
+          "t": "1:24:08"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 51.76,
+          "delta2": -3.55,
+          "partidas": 655,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 42.9,
+        "partidas": 28,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (50% en 16)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -65,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 26.5,
+        "gold_diff_10": -104,
+        "cs_diff_10": -9
+      }
+    },
     {
-     "id": "pochi-sol-mid",
-     "t": "16:48"
+      "campeon": "Ahri",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 52.26,
+          "delta2": -1.83,
+          "partidas": 1016,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 54.5,
+        "partidas": 44,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (58% en 12)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -414,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 40.1,
+        "gold_diff_10": -441,
+        "cs_diff_10": -15
+      }
+    },
+    {
+      "campeon": "Fizz",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 52.38,
+          "delta2": -1.39,
+          "partidas": 399,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": null,
+        "partidas": null,
+        "mejores_items": null,
+        "gold_diff_15": null,
+        "origen": "API oficial Riot: menos de 5 partidas de alto elo contra este rival"
+      }
+    },
+    {
+      "campeon": "Vel'Koz",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 52.67,
+          "delta2": -1.1,
+          "partidas": 150,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": null,
+        "partidas": null,
+        "mejores_items": null,
+        "gold_diff_15": null,
+        "origen": "API oficial Riot: menos de 5 partidas de alto elo contra este rival"
+      }
+    },
+    {
+      "campeon": "Zoe",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 52.85,
+          "delta2": -2.27,
+          "partidas": 263,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 35.3,
+        "partidas": 17,
+        "mejores_items": {
+          "primer_item_comun": "Maldición del Liche",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (40% en 10)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -84,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 17.3,
+        "gold_diff_10": -255,
+        "cs_diff_10": -4
+      }
+    },
+    {
+      "campeon": "Annie",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 53.05,
+          "delta2": -0.1,
+          "partidas": 262,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 100.0,
+        "partidas": 8,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (100% en 8)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 727,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 67.6,
+        "gold_diff_10": -161,
+        "cs_diff_10": -5
+      }
+    },
+    {
+      "campeon": "Katarina",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 53.22,
+          "delta2": -0.9,
+          "partidas": 481,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 61.9,
+        "partidas": 21,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (67% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 410,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 40.9,
+        "gold_diff_10": 129,
+        "cs_diff_10": 8
+      }
+    },
+    {
+      "campeon": "Ekko",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 53.24,
+          "delta2": 0.0,
+          "partidas": 618,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 47.4,
+        "partidas": 19,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (67% en 3)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -100,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 27.3,
+        "gold_diff_10": -332,
+        "cs_diff_10": 1
+      }
+    },
+    {
+      "campeon": "Vladimir",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 53.26,
+          "delta2": -0.74,
+          "partidas": 383,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 71.4,
+        "partidas": 7,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (80% en 5)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -875,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 35.9,
+        "gold_diff_10": -622,
+        "cs_diff_10": -17
+      }
+    },
+    {
+      "campeon": "Galio",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [
+        "Banshee's contra su enganche."
+      ],
+      "fuentes": [
+        {
+          "id": "1v9-sep26",
+          "t": "9:50"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 53.5,
+          "delta2": -1.48,
+          "partidas": 443,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 53.8,
+        "partidas": 26,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (60% en 20)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -125,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 35.5,
+        "gold_diff_10": -146,
+        "cs_diff_10": 2
+      }
+    },
+    {
+      "campeon": "Viktor",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [
+        "Mago: rompe su freeze entrando con W."
+      ],
+      "fuentes": [
+        {
+          "id": "sol-mid-2024",
+          "t": "14:11"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 54.27,
+          "delta2": -1.71,
+          "partidas": 586,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 45.5,
+        "partidas": 22,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (57% en 7)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -586,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 26.9,
+        "gold_diff_10": -346,
+        "cs_diff_10": -18
+      },
+      "calidad_consejo": "GENERAL"
+    },
+    {
+      "campeon": "Aurelion Sol",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 54.45,
+          "delta2": 0.11,
+          "partidas": 191,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 66.7,
+        "partidas": 9,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (100% en 4)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 525,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 35.4,
+        "gold_diff_10": 107,
+        "cs_diff_10": -1
+      }
+    },
+    {
+      "campeon": "Yasuo",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [
+        "Respeta su 3ª Q; oleada cerca de tu torre."
+      ],
+      "fuentes": [
+        {
+          "id": "edu-nov26",
+          "t": "22:54"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 54.67,
+          "delta2": -1.04,
+          "partidas": 653,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 52.2,
+        "partidas": 23,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (60% en 5)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -848,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 33.0,
+        "gold_diff_10": -236,
+        "cs_diff_10": -12
+      }
+    },
+    {
+      "campeon": "Aurora",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 55.24,
+          "delta2": 0.67,
+          "partidas": 248,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 92.3,
+        "partidas": 13,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (100% en 4)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 319,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 66.7,
+        "gold_diff_10": -296,
+        "cs_diff_10": -9
+      }
+    },
+    {
+      "campeon": "Azir",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 55.61,
+          "delta2": -1.86,
+          "partidas": 205,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 66.7,
+        "partidas": 6,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (100% en 3)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 906,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 30.0,
+        "gold_diff_10": 390,
+        "cs_diff_10": 3
+      }
+    },
+    {
+      "campeon": "Syndra",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 55.66,
+          "delta2": -1.2,
+          "partidas": 645,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 43.8,
+        "partidas": 32,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (50% en 18)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -398,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 28.2,
+        "gold_diff_10": -440,
+        "cs_diff_10": -15
+      }
+    },
+    {
+      "campeon": "Diana",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 56.42,
+          "delta2": 1.97,
+          "partidas": 296,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 60.0,
+        "partidas": 10,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (56% en 9)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -1196,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 31.3,
+        "gold_diff_10": -738,
+        "cs_diff_10": -7
+      }
+    },
+    {
+      "campeon": "Orianna",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 56.75,
+          "delta2": -1.02,
+          "partidas": 363,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 57.1,
+        "partidas": 14,
+        "mejores_items": {
+          "primer_item_comun": "Maldición del Liche",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (58% en 12)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -456,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 32.6,
+        "gold_diff_10": -550,
+        "cs_diff_10": -21
+      }
+    },
+    {
+      "campeon": "Locke",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 57.23,
+          "delta2": 1.04,
+          "partidas": 491,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 58.3,
+        "partidas": 24,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (67% en 3)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -1076,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 38.8,
+        "gold_diff_10": -532,
+        "cs_diff_10": -5
+      }
+    },
+    {
+      "campeon": "Hwei",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 57.32,
+          "delta2": 2.69,
+          "partidas": 314,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 71.4,
+        "partidas": 14,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (88% en 8)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 456,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 45.4,
+        "gold_diff_10": -32,
+        "cs_diff_10": -7
+      }
+    },
+    {
+      "campeon": "Kassadin",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [
+        "Ambos escalan: presiona antes de su nivel 16."
+      ],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 57.39,
+          "delta2": 2.04,
+          "partidas": 284,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 44.4,
+        "partidas": 9,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (33% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 345,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 18.9,
+        "gold_diff_10": 272,
+        "cs_diff_10": 3
+      },
+      "calidad_consejo": "SUPUESTO"
+    },
+    {
+      "campeon": "Cassiopeia",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 57.41,
+          "delta2": -0.32,
+          "partidas": 108,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 44.4,
+        "partidas": 9,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (33% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -127,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 18.9,
+        "gold_diff_10": -360,
+        "cs_diff_10": -20
+      }
+    },
+    {
+      "campeon": "Ryze",
+      "carril": "mid",
+      "nivel": "parejo",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 57.49,
+          "delta2": -1.18,
+          "partidas": 167,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 42.9,
+        "partidas": 7,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (50% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -448,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 15.8,
+        "gold_diff_10": -597,
+        "cs_diff_10": -20
+      }
+    },
+    {
+      "campeon": "Malzahar",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 57.51,
+          "delta2": 2.53,
+          "partidas": 466,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 62.5,
+        "partidas": 8,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (100% en 3)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -641,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 30.6,
+        "gold_diff_10": -356,
+        "cs_diff_10": -16
+      }
+    },
+    {
+      "campeon": "Taliyah",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 58.2,
+          "delta2": 2.09,
+          "partidas": 256,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 61.1,
+        "partidas": 18,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (67% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 251,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 38.6,
+        "gold_diff_10": 60,
+        "cs_diff_10": -5
+      }
+    },
+    {
+      "campeon": "Zed",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [
+        "Bone Plating + Unflinching; su patrón de trade es W-Q."
+      ],
+      "fuentes": [
+        {
+          "id": "mauro-sol",
+          "t": "4:19"
+        }
+      ],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 58.23,
+          "delta2": 2.26,
+          "partidas": 565,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 56.5,
+        "partidas": 23,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (75% en 8)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -776,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 36.8,
+        "gold_diff_10": -429,
+        "cs_diff_10": -3
+      }
+    },
+    {
+      "campeon": "Vex",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 58.26,
+          "delta2": 5.02,
+          "partidas": 218,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 42.9,
+        "partidas": 7,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (50% en 4)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 186,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 15.8,
+        "gold_diff_10": 22,
+        "cs_diff_10": -3
+      }
+    },
+    {
+      "campeon": "Akshan",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 59.2,
+          "delta2": 4.04,
+          "partidas": 201,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 45.5,
+        "partidas": 11,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (71% en 7)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 145,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 21.3,
+        "gold_diff_10": -14,
+        "cs_diff_10": -4
+      }
+    },
+    {
+      "campeon": "Twisted Fate",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 59.66,
+          "delta2": 4.81,
+          "partidas": 466,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 58.3,
+        "partidas": 12,
+        "mejores_items": {
+          "primer_item_comun": "Maldición del Liche",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (67% en 3)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 215,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 32.0,
+        "gold_diff_10": -280,
+        "cs_diff_10": 6
+      }
+    },
+    {
+      "campeon": "Sylas",
+      "carril": "mid",
+      "nivel": "favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 59.8,
+          "delta2": 2.92,
+          "partidas": 602,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 60.0,
+        "partidas": 20,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (83% en 6)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -548,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 38.7,
+        "gold_diff_10": -399,
+        "cs_diff_10": -4
+      }
+    },
+    {
+      "campeon": "Qiyana",
+      "carril": "mid",
+      "nivel": "muy_favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 60.26,
+          "delta2": 3.77,
+          "partidas": 151,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 50.0,
+        "partidas": 14,
+        "mejores_items": {
+          "primer_item_comun": "Maldición del Liche",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Maldición del Liche (50% en 8)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -1109,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 26.8,
+        "gold_diff_10": -607,
+        "cs_diff_10": 1
+      }
+    },
+    {
+      "campeon": "Mel",
+      "carril": "mid",
+      "nivel": "muy_favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 60.53,
+          "delta2": 4.62,
+          "partidas": 152,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": null,
+        "partidas": null,
+        "mejores_items": null,
+        "gold_diff_15": null,
+        "origen": "API oficial Riot: menos de 5 partidas de alto elo contra este rival"
+      }
+    },
+    {
+      "campeon": "Lux",
+      "carril": "mid",
+      "nivel": "muy_favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 60.98,
+          "delta2": 6.57,
+          "partidas": 346,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": null,
+        "partidas": null,
+        "mejores_items": null,
+        "gold_diff_15": null,
+        "origen": "API oficial Riot: menos de 5 partidas de alto elo contra este rival"
+      }
+    },
+    {
+      "campeon": "Veigar",
+      "carril": "mid",
+      "nivel": "muy_favorable",
+      "como_jugar": [
+        "Su jaula no te frena si entras con E-W."
+      ],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 62.06,
+          "delta2": 7.45,
+          "partidas": 398,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 100.0,
+        "partidas": 5,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (100% en 4)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": 1128,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 56.6,
+        "gold_diff_10": 610,
+        "cs_diff_10": 6
+      },
+      "calidad_consejo": "SUPUESTO"
+    },
+    {
+      "campeon": "Anivia",
+      "carril": "mid",
+      "nivel": "muy_favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 65.15,
+          "delta2": 10.02,
+          "partidas": 198,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 50.0,
+        "partidas": 6,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (40% en 5)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -167,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 18.8,
+        "gold_diff_10": -494,
+        "cs_diff_10": -15
+      }
+    },
+    {
+      "campeon": "Ezreal",
+      "carril": "mid",
+      "nivel": "muy_favorable",
+      "como_jugar": [],
+      "fuentes": [],
+      "sitios": {
+        "lolalytics_emerald_plus": {
+          "wr_gwen": 65.57,
+          "delta2": 3.64,
+          "partidas": 366,
+          "parche": "26.23",
+          "leido": "2026-12-07"
+        }
+      },
+      "stats": {
+        "winrate_gwen": 50.0,
+        "partidas": 6,
+        "mejores_items": {
+          "primer_item_comun": "Ocaso y Alba",
+          "segundo_item_comun": "Lumbría",
+          "mejor_primer_item": "Ocaso y Alba (75% en 4)",
+          "botas": "Botas del Hechicero"
+        },
+        "gold_diff_15": -1389,
+        "origen": "API oficial Riot, Gwen MIDDLE en partidas Challenger/GM de LAS, KR y EUW, últimos 120 días (dic-2026)",
+        "winrate_min95": 18.8,
+        "gold_diff_10": -937,
+        "cs_diff_10": -21
+      }
+    },
+    {
+      "campeon": "Pantheon",
+      "carril": "mid",
+      "nivel": "sin_datos",
+      "como_jugar": [
+        "Aguanta tu R hasta que gaste su E (bloqueo), luego todo el burst."
+      ],
+      "fuentes": [
+        {
+          "id": "pochi-sol-mid",
+          "t": "16:48"
+        }
+      ],
+      "sitios": {},
+      "stats": {
+        "winrate_gwen": null,
+        "origen": "API oficial Riot: menos de 5 partidas de alto elo contra este rival"
+      }
     }
-   ],
-   "sitios": {},
-   "stats": {
-    "winrate_gwen": null,
-    "origen": "PENDIENTE"
-   }
+  ],
+  "stats_meta": {
+    "fuente": "Riot match-v5 + timeline (API oficial)",
+    "partidas_gwen_mid": 660,
+    "regiones": [
+      "LAS",
+      "KR",
+      "EUW"
+    ],
+    "ligas": [
+      "Challenger",
+      "Grandmaster"
+    ],
+    "fecha": "2026-12-07"
   }
- ]
 }
