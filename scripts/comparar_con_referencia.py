@@ -8,10 +8,13 @@ match-v5 que bajan los scripts de descarga. No usa la API de Riot
 Antes hay que tener las dos carpetas, cada una con cuenta.json,
 partidas/ y timelines/:
     python descargar_perfil.py --riot-id "TuNombre#LAS" --region las --salida datos_lol
-    python descargar_perfil.py --riot-id "SOL1XD#6XX"   --region euw --colas solo --salida datos_sol
+    (para Sol: la carpeta datos_sol/ de descargar_top.py --solo-jugadores, que
+     junta sus varias cuentas; sin cuenta.json el jugador es quien usa el campeón)
 
 Uso:
     python comparar_con_referencia.py --yo datos_lol --ref datos_sol --campeon Gwen --rol MIDDLE
+
+--ref también acepta datos_top (alto elo, se filtra por rol).
 
 Genera comparacion_<campeon>_<rol>.md (informe legible) y .csv (una fila por
 partida, para el modelo) dentro de la carpeta --yo.
@@ -87,7 +90,11 @@ def analizar(m, tl, puuid, campeon, rol, legendarios, botas):
     if info.get("gameDuration", 0) < 900:          # descarta remakes y partidas < 15 min
         return None
     parts = info["participants"]
-    yo = next((x for x in parts if x.get("puuid") == puuid), None)
+    if puuid:
+        yo = next((x for x in parts if x.get("puuid") == puuid), None)
+    else:   # carpeta sin cuenta.json: el jugador es quien usa el campeón (en ese rol)
+        yo = next((x for x in parts if x.get("championName", "").lower() == campeon.lower()
+                   and (not rol or x.get("teamPosition") == rol)), None)
     if not yo or yo.get("championName", "").lower() != campeon.lower():
         return None
     if rol and yo.get("teamPosition") != rol:
@@ -181,10 +188,13 @@ def analizar(m, tl, puuid, campeon, rol, legendarios, botas):
 
 def cargar(carpeta, campeon, rol, legendarios, botas):
     carpeta = Path(carpeta)
+    if not (carpeta / "partidas").exists() and (carpeta / campeon / "partidas").exists():
+        carpeta = carpeta / campeon          # layout de descargar_top.py: datos_sol/Gwen/
+    if not (carpeta / "partidas").exists():
+        sys.exit(f"No encuentro {carpeta / 'partidas'}.")
     cuenta = carpeta / "cuenta.json"
-    if not cuenta.exists():
-        sys.exit(f"Falta {cuenta}. Descarga antes esa cuenta con descargar_perfil.py.")
-    puuid = json.loads(cuenta.read_text(encoding="utf-8"))["puuid"]
+    # sin cuenta.json (descargar_top.py, varias cuentas): se toma a quien juega el campeón
+    puuid = json.loads(cuenta.read_text(encoding="utf-8"))["puuid"] if cuenta.exists() else None
     filas = []
     for f in sorted((carpeta / "partidas").glob("*.json")):
         ft = carpeta / "timelines" / f.name
