@@ -24,7 +24,9 @@ import getpass
 import json
 import os
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 from pathlib import Path
 
@@ -124,19 +126,26 @@ def main():
         candidatos = json.loads(f_jug.read_text())
         print(f"Usando {len(candidatos)} jugadores ya seleccionados ({f_jug}).")
     else:
-        candidatos = []
-        for reg in regiones:
+        def maestria_region(reg):
             plat = PLATAFORMAS[reg]
             jug = jugadores_top(riot, plat, ligas)
             print(f"{reg.upper()}: {len(jug)} jugadores en {', '.join(ligas)}. Revisando maestría...")
+            elegidos = []
             for i, j in enumerate(jug, 1):
                 m = riot.get(f"https://{plat}.api.riotgames.com/lol/champion-mastery/v4/champion-masteries/"
                              f"by-puuid/{j['puuid']}/by-champion/{champ_id}", permitir_404=True)
                 pts = (m or {}).get("championPoints", 0)
                 if pts >= a.min_maestria:
-                    candidatos.append({**j, "region": reg, "maestria": pts})
-                if i % 50 == 0:
-                    print(f"  {i}/{len(jug)}")
+                    elegidos.append({**j, "region": reg, "maestria": pts})
+                if i % 100 == 0:
+                    print(f"  {reg.upper()} {i}/{len(jug)}")
+            return elegidos
+
+        # cada región tiene su propio límite en Riot: se revisan en paralelo
+        candidatos = []
+        with ThreadPoolExecutor(max_workers=len(regiones)) as ex:
+            for r in ex.map(maestria_region, regiones):
+                candidatos.extend(r)
         candidatos.sort(key=lambda c: c["maestria"], reverse=True)
         guardar_json(f_jug, candidatos)
         print(f"{len(candidatos)} jugadores con {a.min_maestria:,}+ puntos de maestría.")
@@ -171,32 +180,49 @@ def main():
     desde = int(time.time()) - a.dias * 86400
     tengo = {f.stem for f in d_p.glob("*.json")}
     print(f"Ya tienes {len(tengo)} partidas. Buscando hasta {a.partidas}...")
-    for c in candidatos:
-        if len(tengo) >= a.partidas:
-            break
-        base = f"https://{REGIONES[c['region']][1]}.api.riotgames.com"
-        ids = riot.get(f"{base}/lol/match/v5/matches/by-puuid/{c['puuid']}/ids"
-                       f"?queue=420&startTime={desde}&count=100") or []
-        nuevas = 0
-        for mid in ids:
+    lock = threading.Lock()
+    en_curso = set()
+
+    def buscar(grupo):
+        for c in grupo:
             if len(tengo) >= a.partidas:
-                break
-            if mid in tengo or mid in revisadas:
-                continue
-            m = riot.get(f"{base}/lol/match/v5/matches/{mid}", permitir_404=True)
-            if not m or not any(x.get("championId") == champ_id for x in m["info"]["participants"]):
-                revisadas.add(mid)
-                continue
-            tl = riot.get(f"{base}/lol/match/v5/matches/{mid}/timeline", permitir_404=True)
-            if not tl:
-                revisadas.add(mid)
-                continue
-            guardar_json(d_p / f"{mid}.json", m)
-            guardar_json(d_t / f"{mid}.json", tl)
-            tengo.add(mid)
-            nuevas += 1
-        guardar_json(f_rev, sorted(revisadas))
-        print(f"  {c['region'].upper()} {c['liga']} ({c['maestria']:,} pts): +{nuevas}  -> total {len(tengo)}")
+                return
+            base = f"https://{REGIONES[c['region']][1]}.api.riotgames.com"
+            ids = riot.get(f"{base}/lol/match/v5/matches/by-puuid/{c['puuid']}/ids"
+                           f"?queue=420&startTime={desde}&count=100") or []
+            nuevas = 0
+            for mid in ids:
+                if len(tengo) >= a.partidas:
+                    break
+                with lock:
+                    if mid in tengo or mid in revisadas or mid in en_curso:
+                        continue
+                    en_curso.add(mid)
+                m = riot.get(f"{base}/lol/match/v5/matches/{mid}", permitir_404=True)
+                if not m or not any(x.get("championId") == champ_id for x in m["info"]["participants"]):
+                    with lock:
+                        revisadas.add(mid)
+                    continue
+                tl = riot.get(f"{base}/lol/match/v5/matches/{mid}/timeline", permitir_404=True)
+                if not tl:
+                    with lock:
+                        revisadas.add(mid)
+                    continue
+                guardar_json(d_p / f"{mid}.json", m)
+                guardar_json(d_t / f"{mid}.json", tl)
+                with lock:
+                    tengo.add(mid)
+                nuevas += 1
+            with lock:
+                guardar_json(f_rev, sorted(revisadas))
+                print(f"  {c['region'].upper()} {c['liga']} ({c['maestria']:,} pts): +{nuevas}  -> total {len(tengo)}")
+
+    # agrupar por servidor de partidas (americas, asia, europe, sea) y buscar en paralelo
+    grupos = {}
+    for c in candidatos:
+        grupos.setdefault(REGIONES[c["region"]][1], []).append(c)
+    with ThreadPoolExecutor(max_workers=len(grupos)) as ex:
+        list(ex.map(buscar, grupos.values()))
 
     # 4. Índice: una fila por partida con los datos del jugador del campeón
     filas = []

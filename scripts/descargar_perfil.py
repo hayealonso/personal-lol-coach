@@ -19,6 +19,7 @@ import getpass
 import json
 import os
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -133,7 +134,7 @@ class Riot:
 
 
 def guardar_json(ruta, datos):
-    tmp = ruta.with_suffix(".tmp")
+    tmp = ruta.with_suffix(f".{os.getpid()}.{threading.get_ident()}.tmp")
     tmp.write_text(json.dumps(datos, ensure_ascii=False), encoding="utf-8")
     tmp.replace(ruta)
 
