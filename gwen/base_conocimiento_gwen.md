@@ -1,5 +1,5 @@
 ---
-nombre: Base de conocimiento de Gwen (top) — v0.1
+nombre: Base de conocimiento de Gwen (top) — v0.1 (para MID ver base_gwen_mid.md)
 parche_objetivo: "26.23 (último parche publicado al 7-dic-2026; Gwen no cambió en 26.17–26.23)"
 fecha: 2026-12-07
 fuentes: ver fuentes/*.md (cada cita lleva [id-fuente mm:ss])

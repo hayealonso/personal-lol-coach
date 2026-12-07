@@ -1,5 +1,5 @@
 {
- "version": "0.1",
+ "version": "0.2",
  "parche": "26.23",
  "fecha": "2026-12-07",
  "campeona": "Gwen",
@@ -286,6 +286,113 @@
     {
      "id": "1v9-sep26",
      "t": "19:51"
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "En mid no buscas ganar la línea: llega a tu spike (Lich Bane o Dusk and Dawn) lo antes posible sin morir.",
+   "por_que": "Gwen mid es hipercarry full AP.",
+   "fuentes": [
+    {
+     "id": "pochi-sol-mid",
+     "t": "0:07"
+    },
+    {
+     "id": "sol-mid-2024",
+     "t": "2:21"
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "Nunca cambies kill por kill; si el mid rival roamea, crashea, tira placa y acelera tu ítem.",
+   "por_que": "Morir te quita farmeo; tu valor es escalar.",
+   "fuentes": [
+    {
+     "id": "pochi-sol-mid",
+     "t": "15:18"
+    },
+    {
+     "id": "pochi-sol-mid",
+     "t": "6:33"
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "Rompe el freeze de magos entrando a la oleada con W; crashea con W para recall sin perder CS.",
+   "por_que": "El mago no puede pegarte dentro de la W.",
+   "fuentes": [
+    {
+     "id": "sol-mid-2024",
+     "t": "14:03"
+    }
+   ]
+  },
+  {
+   "id": "t24",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "Vs magos: E en nivel 1 y W en nivel 2 (E-W nivel 2).",
+   "por_que": "La E da AS y entrada; W bloquea su poke.",
+   "fuentes": [
+    {
+     "id": "pochi-sol-mid",
+     "t": "1:28"
+    }
+   ]
+  },
+  {
+   "id": "t25",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "Con Lich Bane a medio construir no pelees; busca recall con oro para terminarlo.",
+   "por_que": "El componente de MS solo rinde con botas y el ítem completo.",
+   "fuentes": [
+    {
+     "id": "pochi-sol-mid",
+     "t": "7:08"
+    }
+   ]
+  },
+  {
+   "id": "t26",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "Con 1,5–2 ítems ve a side lane; sin TP, la side del objetivo; prioriza tier 2 sobre drakes de poco valor.",
+   "por_que": "Oro de torres acelera tus spikes.",
+   "fuentes": [
+    {
+     "id": "sol-mid-2024",
+     "t": "14:51"
+    },
+    {
+     "id": "sol-mid-2024",
+     "t": "16:01"
+    }
+   ]
+  },
+  {
+   "id": "t27",
+   "fase": "mid",
+   "carril": "mid",
+   "consejo": "Runa por defecto en mid: First Strike + Brujería (Absolute Focus, Gathering Storm).",
+   "por_que": "Oro extra, galletas, CDR de hechizos y escalado.",
+   "fuentes": [
+    {
+     "id": "sitios-1207",
+     "t": "-"
+    },
+    {
+     "id": "sol-mid-2024",
+     "t": "5:55"
     }
    ]
   }

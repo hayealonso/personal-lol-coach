@@ -68,5 +68,35 @@
   "parche": "varios",
   "notas": "fuentes/sol1xd_videos.md",
   "vigencia": "poco contenido explicativo"
+ },
+ {
+  "id": "pochi-sol-mid",
+  "autor": "PochiPoom (analiza a Sol1XD)",
+  "titulo": "¿Cómo funciona la Gwen de Sol?",
+  "url": "https://www.youtube.com/watch?v=WjR-z252waY",
+  "fecha": "2026-08-20",
+  "parche": "26.16",
+  "notas": "fuentes/pochipoom_analisis_gwen_mid_sol.md",
+  "vigencia": "actual (mid)"
+ },
+ {
+  "id": "sol-mid-2024",
+  "autor": "Sol1XD",
+  "titulo": "THE ULTIMATE MIDLANE GWEN GUIDE",
+  "url": "https://www.youtube.com/watch?v=lxUzAZNhNHo",
+  "fecha": "2024-12-03",
+  "parche": "14.23",
+  "notas": "fuentes/sol1xd_ultimate_midlane_guide_2024.md",
+  "vigencia": "filosofía y macro (ítems obsoletos)"
+ },
+ {
+  "id": "sitios-1207",
+  "autor": "lolalytics/u.gg/op.gg (lectura manual)",
+  "titulo": "Gwen mid Emerald+ 26.23",
+  "url": "https://lolalytics.com",
+  "fecha": "2026-12-07",
+  "parche": "26.23",
+  "notas": "sitios_stats/gwen_mid_sitios_2026-12-07.md",
+  "vigencia": "actual"
  }
 ]

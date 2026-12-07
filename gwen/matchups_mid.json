@@ -1,0 +1,1066 @@
+{
+ "version": "0.2",
+ "parche": "26.23",
+ "nota": "Gwen MID. sitios.* = lectura manual de lolalytics; stats.* lo rellena el análisis con la API oficial.",
+ "matchups": [
+  {
+   "campeon": "LeBlanc",
+   "carril": "mid",
+   "nivel": "muy_dificil",
+   "como_jugar": [
+    "Farmear bajo torre, no perseguir.",
+    "Vs asesinos: Bone Plating + Unflinching."
+   ],
+   "fuentes": [
+    {
+     "id": "mauro-sol",
+     "t": "4:19"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 44.95,
+     "delta2": -10.63,
+     "partidas": 327,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "GENERAL"
+  },
+  {
+   "campeon": "Talon",
+   "carril": "mid",
+   "nivel": "dificil",
+   "como_jugar": [
+    "Si roamea: crashea, placa, acelera tu ítem."
+   ],
+   "fuentes": [
+    {
+     "id": "pochi-sol-mid",
+     "t": "6:33"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 49.67,
+     "delta2": -5.1,
+     "partidas": 151,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "GENERAL"
+  },
+  {
+   "campeon": "Xerath",
+   "carril": "mid",
+   "nivel": "dificil",
+   "como_jugar": [
+    "Vs rango puro: Storm Raider's o E en nivel 1 para entrar."
+   ],
+   "fuentes": [
+    {
+     "id": "solii-oct26",
+     "t": "4:05"
+    },
+    {
+     "id": "pochi-sol-mid",
+     "t": "1:28"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 50.39,
+     "delta2": -3.83,
+     "partidas": 256,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "GENERAL"
+  },
+  {
+   "campeon": "Lissandra",
+   "carril": "mid",
+   "nivel": "dificil",
+   "como_jugar": [
+    "Tiene CC para atraparte al entrar: no comprometerse sin W."
+   ],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 50.65,
+     "delta2": -3.9,
+     "partidas": 383,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "GENERAL"
+  },
+  {
+   "campeon": "Akali",
+   "carril": "mid",
+   "nivel": "dificil",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 51.46,
+     "delta2": -4.92,
+     "partidas": 616,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Irelia",
+   "carril": "mid",
+   "nivel": "dificil",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 51.76,
+     "delta2": -4.71,
+     "partidas": 199,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Yone",
+   "carril": "mid",
+   "nivel": "dificil",
+   "como_jugar": [
+    "Storm Raider's; spacing, poke y desenganche; va escudo antes que robo de vida."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "1:24:08"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 51.76,
+     "delta2": -3.55,
+     "partidas": 655,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Ahri",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 52.26,
+     "delta2": -1.83,
+     "partidas": 1016,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Fizz",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 52.38,
+     "delta2": -1.39,
+     "partidas": 399,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Vel'Koz",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 52.67,
+     "delta2": -1.1,
+     "partidas": 150,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Zoe",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 52.85,
+     "delta2": -2.27,
+     "partidas": 263,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Annie",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 53.05,
+     "delta2": -0.1,
+     "partidas": 262,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Katarina",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 53.22,
+     "delta2": -0.9,
+     "partidas": 481,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Ekko",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 53.24,
+     "delta2": 0.0,
+     "partidas": 618,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Vladimir",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 53.26,
+     "delta2": -0.74,
+     "partidas": 383,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Galio",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [
+    "Banshee's contra su enganche."
+   ],
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "9:50"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 53.5,
+     "delta2": -1.48,
+     "partidas": 443,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Viktor",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [
+    "Mago: rompe su freeze entrando con W."
+   ],
+   "fuentes": [
+    {
+     "id": "sol-mid-2024",
+     "t": "14:11"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 54.27,
+     "delta2": -1.71,
+     "partidas": 586,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "GENERAL"
+  },
+  {
+   "campeon": "Aurelion Sol",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 54.45,
+     "delta2": 0.11,
+     "partidas": 191,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Yasuo",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [
+    "Respeta su 3ª Q; oleada cerca de tu torre."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "22:54"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 54.67,
+     "delta2": -1.04,
+     "partidas": 653,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Aurora",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 55.24,
+     "delta2": 0.67,
+     "partidas": 248,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Azir",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 55.61,
+     "delta2": -1.86,
+     "partidas": 205,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Syndra",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 55.66,
+     "delta2": -1.2,
+     "partidas": 645,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Diana",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 56.42,
+     "delta2": 1.97,
+     "partidas": 296,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Orianna",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 56.75,
+     "delta2": -1.02,
+     "partidas": 363,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Locke",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 57.23,
+     "delta2": 1.04,
+     "partidas": 491,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Hwei",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 57.32,
+     "delta2": 2.69,
+     "partidas": 314,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Kassadin",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [
+    "Ambos escalan: presiona antes de su nivel 16."
+   ],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 57.39,
+     "delta2": 2.04,
+     "partidas": 284,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "SUPUESTO"
+  },
+  {
+   "campeon": "Cassiopeia",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 57.41,
+     "delta2": -0.32,
+     "partidas": 108,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Ryze",
+   "carril": "mid",
+   "nivel": "parejo",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 57.49,
+     "delta2": -1.18,
+     "partidas": 167,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Malzahar",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 57.51,
+     "delta2": 2.53,
+     "partidas": 466,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Taliyah",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 58.2,
+     "delta2": 2.09,
+     "partidas": 256,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Zed",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [
+    "Bone Plating + Unflinching; su patrón de trade es W-Q."
+   ],
+   "fuentes": [
+    {
+     "id": "mauro-sol",
+     "t": "4:19"
+    }
+   ],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 58.23,
+     "delta2": 2.26,
+     "partidas": 565,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Vex",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 58.26,
+     "delta2": 5.02,
+     "partidas": 218,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Akshan",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 59.2,
+     "delta2": 4.04,
+     "partidas": 201,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Twisted Fate",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 59.66,
+     "delta2": 4.81,
+     "partidas": 466,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Sylas",
+   "carril": "mid",
+   "nivel": "favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 59.8,
+     "delta2": 2.92,
+     "partidas": 602,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Qiyana",
+   "carril": "mid",
+   "nivel": "muy_favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 60.26,
+     "delta2": 3.77,
+     "partidas": 151,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Mel",
+   "carril": "mid",
+   "nivel": "muy_favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 60.53,
+     "delta2": 4.62,
+     "partidas": 152,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Lux",
+   "carril": "mid",
+   "nivel": "muy_favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 60.98,
+     "delta2": 6.57,
+     "partidas": 346,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Veigar",
+   "carril": "mid",
+   "nivel": "muy_favorable",
+   "como_jugar": [
+    "Su jaula no te frena si entras con E-W."
+   ],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 62.06,
+     "delta2": 7.45,
+     "partidas": 398,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   },
+   "calidad_consejo": "SUPUESTO"
+  },
+  {
+   "campeon": "Anivia",
+   "carril": "mid",
+   "nivel": "muy_favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 65.15,
+     "delta2": 10.02,
+     "partidas": 198,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Ezreal",
+   "carril": "mid",
+   "nivel": "muy_favorable",
+   "como_jugar": [],
+   "fuentes": [],
+   "sitios": {
+    "lolalytics_emerald_plus": {
+     "wr_gwen": 65.57,
+     "delta2": 3.64,
+     "partidas": 366,
+     "parche": "26.23",
+     "leido": "2026-12-07"
+    }
+   },
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM, teamPosition=MIDDLE)"
+   }
+  },
+  {
+   "campeon": "Pantheon",
+   "carril": "mid",
+   "nivel": "sin_datos",
+   "como_jugar": [
+    "Aguanta tu R hasta que gaste su E (bloqueo), luego todo el burst."
+   ],
+   "fuentes": [
+    {
+     "id": "pochi-sol-mid",
+     "t": "16:48"
+    }
+   ],
+   "sitios": {},
+   "stats": {
+    "winrate_gwen": null,
+    "origen": "PENDIENTE"
+   }
+  }
+ ]
+}
