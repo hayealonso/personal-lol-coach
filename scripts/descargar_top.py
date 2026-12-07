@@ -223,6 +223,8 @@ def main():
                 m = riot.get(f"{base}/lol/match/v5/matches/{mid}", permitir_404=True)
                 jugadores_champ = [x for x in (m or {}).get("info", {}).get("participants", [])
                                    if x.get("championId") == champ_id]
+                if a.solo_jugadores:  # solo partidas donde el campeón lo jugó la persona pedida
+                    jugadores_champ = [x for x in jugadores_champ if x.get("puuid") == c["puuid"]]
                 if not jugadores_champ:
                     with lock:
                         revisadas.add(mid)  # sin el campeón: no se vuelve a mirar
@@ -236,7 +238,8 @@ def main():
                     continue
                 # quien juega el campeón en una partida de alto elo también es buen candidato
                 for x in m["info"]["participants"]:
-                    if x.get("championId") == champ_id and x.get("puuid") and (not rol or x.get("teamPosition") == rol):
+                    if (not a.solo_jugadores and x.get("championId") == champ_id and x.get("puuid")
+                            and (not rol or x.get("teamPosition") == rol)):
                         with lock:
                             if x["puuid"] not in conocidos:
                                 conocidos.add(x["puuid"])
