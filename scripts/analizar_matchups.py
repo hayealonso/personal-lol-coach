@@ -132,6 +132,7 @@ def main():
     p.add_argument("--campeon", default="Gwen")
     p.add_argument("--top", default="datos_top", help="Carpeta de descargar_top.py")
     p.add_argument("--mios", default="datos_lol", help="Carpeta de descargar_perfil.py")
+    p.add_argument("--rol", default="", help="Solo partidas en este rol (ej. MIDDLE)")
     p.add_argument("--min", type=int, default=5, help="Mínimo de partidas para listar un rival")
     a = p.parse_args()
 
@@ -155,6 +156,12 @@ def main():
     nom = lambda i: nombres.get(i, str(i)) if i else "-"
 
     top = cargar(base / "partidas", base / "timelines", champ_id, None, legendarios, botas)
+    if a.rol:
+        rol = a.rol.upper().replace("MID", "MIDDLE").replace("MIDDLEDLE", "MIDDLE")
+        top = [r for r in top if r["rol"] == rol]
+        mias_filtro = rol
+    else:
+        mias_filtro = None
     print(f"{len(top)} partidas de alto elo con {base.name} analizadas.")
 
     mias = []
@@ -162,6 +169,8 @@ def main():
     if cuenta.exists():
         puuid = json.loads(cuenta.read_text(encoding="utf-8"))["puuid"]
         mias = cargar(Path(a.mios) / "partidas", Path(a.mios) / "timelines", champ_id, puuid, legendarios, botas)
+        if mias_filtro:
+            mias = [r for r in mias if r["rol"] == mias_filtro]
         print(f"{len(mias)} partidas tuyas con {base.name}.")
 
     por_rival = defaultdict(list)

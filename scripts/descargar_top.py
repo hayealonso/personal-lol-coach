@@ -110,6 +110,7 @@ def main():
                    help="Puntos de maestría mínimos con el campeón (por defecto 100000)")
     p.add_argument("--dias", type=int, default=120, help="Solo partidas de los últimos N días (por defecto 120)")
     p.add_argument("--salida", default="datos_top")
+    p.add_argument("--rol", default="", help="Guardar solo partidas donde el campeón jugó este rol: TOP, MIDDLE, JUNGLE, BOTTOM, UTILITY")
     p.add_argument("--jugadores", default="",
                    help='Jugadores concretos a incluir primero, "Nombre#TAG@region" separados por coma')
     a = p.parse_args()
@@ -191,6 +192,7 @@ def main():
 
     # 3. Partidas recientes de esos jugadores que incluyan al campeón
     desde = int(time.time()) - a.dias * 86400
+    rol = a.rol.upper().replace("MID", "MIDDLE").replace("MIDDLEDLE", "MIDDLE")
     tengo = {f.stem for f in d_p.glob("*.json")}
     print(f"Ya tienes {len(tengo)} partidas. Buscando hasta {a.partidas}...")
     lock = threading.Lock()
@@ -213,10 +215,14 @@ def main():
                         continue
                     en_curso.add(mid)
                 m = riot.get(f"{base}/lol/match/v5/matches/{mid}", permitir_404=True)
-                if not m or not any(x.get("championId") == champ_id for x in m["info"]["participants"]):
+                jugadores_champ = [x for x in (m or {}).get("info", {}).get("participants", [])
+                                   if x.get("championId") == champ_id]
+                if not jugadores_champ:
                     with lock:
-                        revisadas.add(mid)
+                        revisadas.add(mid)  # sin el campeón: no se vuelve a mirar
                     continue
+                if rol and not any(x.get("teamPosition") == rol for x in jugadores_champ):
+                    continue  # otro rol: se salta, pero puede servir en otra corrida sin --rol
                 tl = riot.get(f"{base}/lol/match/v5/matches/{mid}/timeline", permitir_404=True)
                 if not tl:
                     with lock:
@@ -224,7 +230,7 @@ def main():
                     continue
                 # quien juega el campeón en una partida de alto elo también es buen candidato
                 for x in m["info"]["participants"]:
-                    if x.get("championId") == champ_id and x.get("puuid"):
+                    if x.get("championId") == champ_id and x.get("puuid") and (not rol or x.get("teamPosition") == rol):
                         with lock:
                             if x["puuid"] not in conocidos:
                                 conocidos.add(x["puuid"])
