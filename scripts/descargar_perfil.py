@@ -86,7 +86,12 @@ class Riot:
         ultimo_error = None
         for intento in range(6):
             self.limitador.esperar()
-            req = urllib.request.Request(url, headers={"X-Riot-Token": self.clave})
+            req = urllib.request.Request(url, headers={
+                "X-Riot-Token": self.clave,
+                # Cloudflare bloquea el User-Agent por defecto de urllib (error 1010)
+                "User-Agent": "personal-lol-coach/1.0",
+                "Accept": "application/json",
+            })
             try:
                 with urllib.request.urlopen(req, timeout=30) as r:
                     return json.loads(r.read().decode("utf-8"))
