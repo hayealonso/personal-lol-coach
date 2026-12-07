@@ -1,0 +1,102 @@
+[
+ {
+  "id": "edu-nov26",
+  "autor": "Ninkey",
+  "titulo": "GWEN TOP Unranked To Masters EDUCATIONAL",
+  "url": "https://www.youtube.com/watch?v=s2iSvUQ1UQ0",
+  "fecha": "2026-11-20",
+  "parche": "26.23",
+  "notas": "fuentes/ninkey_unranked_masters_nov2026.md",
+  "vigencia": "actual"
+ },
+ {
+  "id": "1v9-sep26",
+  "autor": "Ninkey",
+  "titulo": "HOW TO 1V9 ON GWEN",
+  "url": "https://www.youtube.com/watch?v=T9JLQlXq-yo",
+  "fecha": "2026-09-24",
+  "parche": "26.19",
+  "notas": "fuentes/ninkey_1v9_guide_sep2026.md",
+  "vigencia": "actual (hechizos superados por edu-nov26)"
+ },
+ {
+  "id": "rank1-abr26",
+  "autor": "Ninkey",
+  "titulo": "2026 RANK 1 GWEN GUIDE",
+  "url": "https://www.youtube.com/watch?v=H8ihZoRul-Q",
+  "fecha": "2026-04-04",
+  "parche": "26.7",
+  "notas": "fuentes/ninkey_2026_rank1_guide.md",
+  "vigencia": "parcial (pre rework Dusk and Dawn 26.09)"
+ },
+ {
+  "id": "ult-2025",
+  "autor": "Ninkey",
+  "titulo": "The ULTIMATE Gwen Guide (Post Rework)",
+  "url": "https://www.youtube.com/watch?v=bQXFO710Rfw",
+  "fecha": "2025-06-14",
+  "parche": "25.12",
+  "notas": "fuentes/ninkey_ultimate_post_rework_2025.md",
+  "vigencia": "solo mecánicas"
+ },
+ {
+  "id": "mauro-sol",
+  "autor": "maurogarih (coach LEC) + Sol1XD",
+  "titulo": "Si juegas MIDLANERS cuerpo a cuerpo MIRA ESTO ft. Sol1XD",
+  "url": "https://www.youtube.com/watch?v=32sp2d-0A5k",
+  "fecha": "2026-03-25",
+  "parche": "26.6",
+  "notas": "fuentes/maurogarih_coaching_sol1xd_oleadas.md",
+  "vigencia": "conceptos atemporales"
+ },
+ {
+  "id": "solii-oct26",
+  "autor": "SrSolii",
+  "titulo": "GÁNALE a CUALQUIER CAMPEÓN de RANGO en TOP con la nueva MEJOR RUNA para GWEN",
+  "url": "https://www.youtube.com/watch?v=9s2kZEWiJxI",
+  "fecha": "2026-10-28",
+  "parche": "26.21",
+  "notas": "fuentes/srsolii_storm_raider_vs_kennen.md",
+  "vigencia": "actual"
+ },
+ {
+  "id": "sol1xd",
+  "autor": "Sol1XD",
+  "titulo": "LA RUNA SECRETA DE GWEN / EL MEJOR ITEM para GWEN",
+  "url": "https://www.youtube.com/@Sol1XD",
+  "fecha": "2026",
+  "parche": "varios",
+  "notas": "fuentes/sol1xd_videos.md",
+  "vigencia": "poco contenido explicativo"
+ },
+ {
+  "id": "pochi-sol-mid",
+  "autor": "PochiPoom (analiza a Sol1XD)",
+  "titulo": "¿Cómo funciona la Gwen de Sol?",
+  "url": "https://www.youtube.com/watch?v=WjR-z252waY",
+  "fecha": "2026-08-20",
+  "parche": "26.16",
+  "notas": "fuentes/pochipoom_analisis_gwen_mid_sol.md",
+  "vigencia": "actual (mid)"
+ },
+ {
+  "id": "sol-mid-2024",
+  "autor": "Sol1XD",
+  "titulo": "THE ULTIMATE MIDLANE GWEN GUIDE",
+  "url": "https://www.youtube.com/watch?v=lxUzAZNhNHo",
+  "fecha": "2024-12-03",
+  "parche": "14.23",
+  "notas": "fuentes/sol1xd_ultimate_midlane_guide_2024.md",
+  "vigencia": "filosofía y macro (ítems obsoletos)"
+ },
+ {
+  "id": "sitios-1207",
+  "autor": "lolalytics/u.gg/op.gg (lectura manual)",
+  "titulo": "Gwen mid Emerald+ 26.23",
+  "url": "https://lolalytics.com",
+  "fecha": "2026-12-07",
+  "parche": "26.23",
+  "notas": "sitios_stats/gwen_mid_sitios_2026-12-07.md",
+  "vigencia": "actual"
+ }
+]

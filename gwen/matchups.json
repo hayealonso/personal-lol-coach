@@ -1,0 +1,647 @@
+{
+ "version": "0.1",
+ "parche": "26.23",
+ "nota": "Cualitativo de guías; campos stats.* los rellena el análisis de datos (API oficial Riot).",
+ "matchups": [
+  {
+   "campeon": "Gangplank",
+   "dificultad": "facil",
+   "runas": "Conqueror; Cash Back + Cosmic",
+   "hechizos": "Flash+TP",
+   "items_situacionales": [
+    "Cull aceptable si GP va setup de escalado; normalmente Dark Seal"
+   ],
+   "como_jugar": [
+    "Si empieza barril juega más arriba; si empieza Q, más atrás/arbustos.",
+    "Lejos del barril hasta tener W; con W, E-W sobre el barril y pelea.",
+    "Caminar adelante/atrás junto al barril para hacerle fallar.",
+    "Slow push y freeze delante de tu torre: pierde un nivel de XP.",
+    "Si te gana línea no lo superas hasta 2–3 ítems."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "3:04"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "7:46"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "5:44"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Yasuo",
+   "dificultad": "media",
+   "runas": "Conqueror o Resolve (Bone Plating)",
+   "hechizos": "Flash+TP",
+   "items_situacionales": [
+    "Plated Steelcaps (top+jungla AD)"
+   ],
+   "como_jugar": [
+    "No pelear early; tradear con Q en su rango.",
+    "Respetar la 3ª Q (tornado).",
+    "Oleada cerca de tu torre; tradear ahí; hacerle perder el cañón.",
+    "Proxy farm: lejos de su oleada es inútil."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "22:54"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "28:59"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "31:04"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Jax",
+   "dificultad": "dificil",
+   "runas": "Conqueror + Resolve secundaria (Bone Plating/Overgrowth)",
+   "hechizos": "Flash+TP (no Exhaust: lo esquiva con ward-hop)",
+   "items_situacionales": [
+    "Riftmaker 2º (te one-shotea incluso con Dusk and Dawn)",
+    "Componentes de vida"
+   ],
+   "como_jugar": [
+    "Nunca comprometerse: auto-Q-atrás; cada Q que tanquea es una victoria.",
+    "Pelear solo cuando gaste E (Counter Strike).",
+    "Nunca E-Q hacia delante salvo para cebar; esperar con 2 stacks de Q.",
+    "Con Lethal Tempo+Ignite: no dejarle llegar a nivel 4 encima de ti; freeze pegado a tu torre cediendo melees, nunca el cañón.",
+    "Si lo sacas de la oleada sin Flash, puedes pelear; cerca de su torre pierdes.",
+    "Tras 1 ítem el matchup es cómodo."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "41:56"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:00:14"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:02:18"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:09:23"
+    },
+    {
+     "id": "rank1-abr26",
+     "t": "1:28"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Renekton",
+   "dificultad": "dificil",
+   "runas": "Conqueror + Bone Plating (Storm Raider's malo)",
+   "hechizos": "Flash+TP",
+   "items_situacionales": [
+    "Componentes de vida en 1ª vuelta"
+   ],
+   "como_jugar": [
+    "Tu Q tiene menos CD y empuja más: Q contra su Q normal gana.",
+    "Nunca tanquear su Q potenciada (furia): ahí necesitas Q+auto y pierdes.",
+    "Trades tempranos y luego empujar y no morir al gank.",
+    "Freeze cerca de tu torre; jugar la siguiente R con Flash y Bone Plating."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "1:17:26"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:23:02"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Riven",
+   "dificultad": "muy_dificil",
+   "runas": "Resolve (Bone Plating)",
+   "hechizos": "Flash+Exhaust",
+   "items_situacionales": [],
+   "como_jugar": [
+    "Mejor ban en Elo bajo.",
+    "Te zonea desde nivel 1: quedarse en rango de XP, jugar reactivo."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "0:34"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "14:02"
+    },
+    {
+     "id": "rank1-abr26",
+     "t": "5:04"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Tryndamere",
+   "dificultad": "dificil",
+   "runas": "Resolve (Bone Plating)",
+   "hechizos": "Flash+Exhaust",
+   "items_situacionales": [],
+   "como_jugar": [
+    "Tras su burst le ganas con daño sostenido; Exhaust lo contrarresta."
+   ],
+   "fuentes": [
+    {
+     "id": "rank1-abr26",
+     "t": "6:03"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:26:00"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Sett",
+   "dificultad": "dificil_early",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [
+    "No pelear nivel 1 (su E te stunea contra minions).",
+    "All-in cuando gaste habilidades en la oleada."
+   ],
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "14:09"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "21:25"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   },
+   "supuesto": "Transcripción dice 'set'; por contexto es Sett."
+  },
+  {
+   "campeon": "Jayce",
+   "dificultad": "dificil",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [
+    "Ban habitual de Ninkey con red side/counterpick."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "26:12"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Kennen",
+   "dificultad": "media (buena con Storm Raider's)",
+   "runas": "Storm Raider's + Nimbus Cloak + Cosmic Insight",
+   "hechizos": "Flash+Ignite",
+   "items_situacionales": [
+    "Void Staff antes de Rabadon's si compran MR"
+   ],
+   "como_jugar": [
+    "Pelear con Flash+Ignite disponibles.",
+    "Su R/estuneos: cuidado bajo torre.",
+    "Con Storm Raider's no puede escapar."
+   ],
+   "fuentes": [
+    {
+     "id": "solii-oct26",
+     "t": "4:05"
+    },
+    {
+     "id": "solii-oct26",
+     "t": "22:34"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Yone",
+   "dificultad": "media",
+   "runas": "Storm Raider's",
+   "hechizos": "Flash+TP",
+   "items_situacionales": [],
+   "como_jugar": [
+    "Spacing; poke y desenganche.",
+    "Yone suele ir escudo antes que robo de vida: lo superas con tiempo."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "1:24:08"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:25:18"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Warwick",
+   "dificultad": "muy_dificil",
+   "runas": null,
+   "hechizos": "Flash+TP",
+   "items_situacionales": [],
+   "como_jugar": [
+    "Sin condición de victoria 1v1: TP y farmear."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "57:56"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Shen",
+   "dificultad": "nivel1_fuerte",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [
+    "No tradear si su espada está detrás de ti.",
+    "Tu Q sí obtiene stacks de su W."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "1:06:59"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "1:14:04"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Illaoi",
+   "dificultad": "favorable",
+   "runas": "Conqueror (Storm Raider's malo)",
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [
+    "Oleada cerca de tu torre."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "23:41"
+    },
+    {
+     "id": "edu-nov26",
+     "t": "52:07"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   },
+   "supuesto": "Ninkey dice 'Aurelia'; por contexto (sustain, oleada) es Illaoi."
+  },
+  {
+   "campeon": "Volibear",
+   "dificultad": "favorable",
+   "runas": "Conqueror",
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:07"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "K'Sante",
+   "dificultad": "favorable",
+   "runas": "Conqueror",
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:07"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Ornn",
+   "dificultad": "favorable",
+   "runas": "Conqueror",
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:07"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Fiora",
+   "dificultad": "favorable",
+   "runas": "Conqueror",
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [
+    "Ignite compensa no comprar antiheal."
+   ],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:07"
+    },
+    {
+     "id": "rank1-abr26",
+     "t": "5:49"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Darius",
+   "dificultad": "jugable",
+   "runas": "Conqueror",
+   "hechizos": null,
+   "items_situacionales": [],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:12"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Ambessa",
+   "dificultad": "algo_dificil",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [
+    "Zhonya's vs su R"
+   ],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "52:22"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "9:25"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Galio",
+   "dificultad": "molesto",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [
+    "Banshee's"
+   ],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "edu-nov26",
+     "t": "41:46"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "9:50"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Garen",
+   "dificultad": "media",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [
+    "Poción recargable"
+   ],
+   "como_jugar": [
+    "Last Stand no rinde (te burstea)."
+   ],
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "3:33"
+    },
+    {
+     "id": "1v9-sep26",
+     "t": "16:59"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  },
+  {
+   "campeon": "Vladimir",
+   "dificultad": "media",
+   "runas": null,
+   "hechizos": null,
+   "items_situacionales": [
+    "Poción recargable"
+   ],
+   "como_jugar": [],
+   "fuentes": [
+    {
+     "id": "1v9-sep26",
+     "t": "16:59"
+    }
+   ],
+   "stats": {
+    "winrate_gwen": null,
+    "partidas": null,
+    "mejores_items": null,
+    "gold_diff_15": null,
+    "origen": "PENDIENTE hilo de datos (API Riot, Challenger/GM)",
+    "parche": null
+   }
+  }
+ ]
+}
