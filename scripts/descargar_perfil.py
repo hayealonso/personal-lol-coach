@@ -98,6 +98,9 @@ class Riot:
                     continue
                 if e.code == 404 and permitir_404:
                     return None
+                if e.code == 400:
+                    sys.exit(f"Riot respondió 400 (petición inválida): {url.split('?')[0]}. "
+                             "Suele ser una clave mal pegada o un Riot ID mal escrito.")
                 if e.code in (401, 403):
                     sys.exit(
                         "La clave fue rechazada (401/403). Las claves de desarrollo "
@@ -138,9 +141,15 @@ def main():
     nombre, tag = a.riot_id.rsplit("#", 1)
 
     clave = os.environ.get("RIOT_API_KEY") or getpass.getpass("Pega tu clave de la API de Riot (no se verá): ")
-    clave = clave.strip()
-    if not clave.startswith("RGAPI-"):
-        print("Aviso: la clave normalmente empieza por RGAPI-.")
+    # quita espacios y caracteres invisibles (p. ej. Ctrl+V en PowerShell mete \x16)
+    clave = "".join(c for c in clave if c.isprintable() and not c.isspace())
+    if not clave.startswith("RGAPI-") or len(clave) < 40:
+        sys.exit(
+            f"La clave no se leyó bien (llegaron {len(clave)} caracteres; debe empezar por RGAPI- "
+            "y tener unos 42). En PowerShell, Ctrl+V no funciona en ese campo oculto. "
+            "Usa clic derecho para pegar, o define la clave antes de lanzar el script:\n"
+            '  $env:RIOT_API_KEY = "RGAPI-..."'
+        )
 
     riot = Riot(clave)
     ruta_cuentas, ruta_partidas = REGIONES[a.region]
