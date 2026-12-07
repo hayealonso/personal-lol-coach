@@ -26,7 +26,6 @@ import os
 import sys
 import threading
 import time
-from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 from pathlib import Path
 
@@ -43,6 +42,21 @@ LIGAS = {
     "master": "masterleagues",
 }
 UA = {"User-Agent": "personal-lol-coach/1.0"}
+
+
+def en_paralelo(funcion, elementos):
+    """Corre funcion(e) para cada elemento en hilos aparte, sin bloquear Ctrl+C."""
+    resultados = [None] * len(elementos)
+
+    def correr(i, e):
+        resultados[i] = funcion(e)
+
+    hilos = [threading.Thread(target=correr, args=(i, e), daemon=True) for i, e in enumerate(elementos)]
+    for h in hilos:
+        h.start()
+    while any(h.is_alive() for h in hilos):
+        time.sleep(0.5)  # el hilo principal queda libre para recibir Ctrl+C
+    return resultados
 
 
 def leer_clave():
@@ -143,9 +157,8 @@ def main():
 
         # cada región tiene su propio límite en Riot: se revisan en paralelo
         candidatos = []
-        with ThreadPoolExecutor(max_workers=len(regiones)) as ex:
-            for r in ex.map(maestria_region, regiones):
-                candidatos.extend(r)
+        for r in en_paralelo(maestria_region, regiones):
+            candidatos.extend(r)
         candidatos.sort(key=lambda c: c["maestria"], reverse=True)
         guardar_json(f_jug, candidatos)
         print(f"{len(candidatos)} jugadores con {a.min_maestria:,}+ puntos de maestría.")
@@ -230,8 +243,7 @@ def main():
     grupos = {}
     for c in candidatos:
         grupos.setdefault(REGIONES[c["region"]][1], []).append(c)
-    with ThreadPoolExecutor(max_workers=len(grupos)) as ex:
-        list(ex.map(buscar, grupos.values()))
+    en_paralelo(buscar, list(grupos.values()))
 
     # 4. Índice: una fila por partida con los datos del jugador del campeón
     filas = []
@@ -269,3 +281,4 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         print("\nInterrumpido. Vuelve a lanzarlo para continuar donde quedó.")
+        os._exit(1)
