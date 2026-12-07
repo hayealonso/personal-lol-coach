@@ -110,6 +110,8 @@ def main():
                    help="Puntos de maestría mínimos con el campeón (por defecto 100000)")
     p.add_argument("--dias", type=int, default=120, help="Solo partidas de los últimos N días (por defecto 120)")
     p.add_argument("--salida", default="datos_top")
+    p.add_argument("--solo-jugadores", action="store_true",
+                   help="No buscar en Challenger/GM: usar solo los de --jugadores")
     p.add_argument("--rol", default="", help="Guardar solo partidas donde el campeón jugó este rol: TOP, MIDDLE, JUNGLE, BOTTOM, UTILITY")
     p.add_argument("--jugadores", default="",
                    help='Jugadores concretos a incluir primero, "Nombre#TAG@region" separados por coma')
@@ -137,7 +139,11 @@ def main():
     revisadas = set(json.loads(f_rev.read_text())) if f_rev.exists() else set()
 
     # 1-2. Jugadores top con maestría alta (se guarda para no repetirlo)
-    if f_jug.exists():
+    if a.solo_jugadores:
+        if not a.jugadores:
+            sys.exit("--solo-jugadores necesita --jugadores.")
+        candidatos = []
+    elif f_jug.exists():
         candidatos = json.loads(f_jug.read_text())
         print(f"Usando {len(candidatos)} jugadores ya seleccionados ({f_jug}).")
     else:
