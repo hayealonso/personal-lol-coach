@@ -80,12 +80,14 @@ class Limitador:
 class Riot:
     def __init__(self, clave):
         self.clave = clave
-        self.limitador = Limitador()
+        self.limitadores = {}  # Riot limita por región: un limitador por host
 
     def get(self, url, permitir_404=False):
         ultimo_error = None
+        host = urllib.parse.urlparse(url).netloc
+        limitador = self.limitadores.setdefault(host, Limitador())
         for intento in range(6):
-            self.limitador.esperar()
+            limitador.esperar()
             req = urllib.request.Request(url, headers={
                 "X-Riot-Token": self.clave,
                 # Cloudflare bloquea el User-Agent por defecto de urllib (error 1010)
